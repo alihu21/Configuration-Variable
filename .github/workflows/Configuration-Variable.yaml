@@ -10,6 +10,6 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: show application name 
-              run: echo "application namr is ${{vars.APP.NAME}}"
+              run: echo "application name is ${{vars.APP_NAME}}"
             - name: show environment name 
               run: echo "environment name is ${{vars.NODE_ENV}}"
