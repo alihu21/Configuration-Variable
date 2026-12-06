@@ -1,15 +1,14 @@
-name: configuration variable practical
+name: job timeout practical
 
 on:
     push:
-        branches:
-            - main
 
 jobs:
-    demo:
+    test:
         runs-on: ubuntu-latest
+        timeout-minutes: 2
         steps:
-            - name: show application name 
-              run: echo "application name is ${{vars.APP_NAME}}"
-            - name: show environment name 
-              run: echo "environment name is ${{vars.NODE_ENV}}"
+            - name: install dependencies
+              run: echo "running and installing the dependencies"
+            - name:  runt test
+              run: sleep 160
