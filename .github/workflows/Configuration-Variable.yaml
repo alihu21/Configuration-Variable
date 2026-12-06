@@ -1,0 +1,15 @@
+name: configuration variable practical
+
+on:
+    push:
+        branches:
+            - main
+
+jobs:
+    demo:
+        runs-on: ubuntu-latest
+        steps:
+            - name: show application name 
+              run: echo "application namr is ${{vars.APP.NAME}}"
+            - name: show environment name 
+              run: echo "environment name is ${{vars.NODE_ENV}}"
